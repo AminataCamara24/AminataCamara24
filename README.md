@@ -1,16 +1,30 @@
-## Hi there 👋
+Bonjour, je suis Aminata Sita Camara 👋
 
-<!--
-**AminataCamara24/AminataCamara24** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Étudiante en 2e année de BUT Informatique à l'IUT d'Aix-Marseille (site d'Arles), parcours développement, conception et validation.
 
-Here are some ideas to get you started:
+🎯 Je recherche un stage de développement à partir de février 2027, puis une alternance pour ma 3e année (septembre 2027). 📍 Nîmes (30), mobile partout en France.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌐 Portfolio : aminatacamara24.github.io/portfolio-aminata-sita-camara
+🛠️ Ce que j'utilise
+Domaine	Technologies
+Langages	C++, JavaScript, Python, Java, PHP, SQL
+Web	HTML / CSS, Vue.js, React.js, Node.js, Bootstrap, Vite
+Applications	C++ avec Qt
+Tests et qualité	Vitest, Boost.Test, Doxygen, Makefile
+Bases de données	PostgreSQL, Oracle
+Systèmes	Debian, Windows, VirtualBox, Postfix
+Travail en équipe	Git, GitLab, Scrum, Trello, Jira
+📂 Projets à découvrir
+Projet	En bref	Technos
+ArchiSim	Simulateur visuel d'un ordinateur qui exécute de l'assembleur x86-64 pas à pas. Projet de 5 étudiants en Scrum, j'ai codé la lecture du code assembleur (parseur).	Vue 3, JavaScript, Vitest
+Classe Polynome en C++	Classe C++ développée à 7 avec Git : constructeurs, opérateurs, dérivée, intégrale, tests et documentation.	C++, Boost.Test, Doxygen
+Portfolio	Mon site personnel, publié avec GitHub Pages.	HTML, CSS, JavaScript
+🌱 En ce moment
+
+    Je continue ArchiSim (sprint 2 : tableaux en mémoire, sous-registres).
+    J'approfondis Git et les tests automatisés.
+
+📫 Me contacter
+
+Le plus simple : la page contact de mon portfolio.
+
