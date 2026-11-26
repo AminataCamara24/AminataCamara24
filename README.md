@@ -20,7 +20,7 @@
 | [ArchiSim](https://github.com/AminataCamara24/Archisim) | Simulateur visuel d'un ordinateur qui exécute de l'assembleur x86-64 pas à pas. Projet de 5 étudiants en Scrum, j'ai codé la lecture du code assembleur (parseur). | Vue 3, JavaScript, Vitest |
 | [Classe Polynome en C++](https://github.com/AminataCamara24/implementation-classe-cpp) | Classe C++ développée à 7 avec Git : constructeurs, opérateurs, dérivée, intégrale, tests et documentation. | C++, Boost.Test, Doxygen |
 | [Portfolio](https://github.com/AminataCamara24/portfolio-aminata-sita-camara) | Mon site personnel, publié avec GitHub Pages. | HTML, CSS, JavaScript |
-## 🌱 En ce moment
+##  En ce moment
 * Je continue ArchiSim (sprint 2 : tableaux en mémoire, sous-registres).
 * J'approfondis Git et les tests automatisés.
 ## 📫 Me contacter
